@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="120" viewBox="0 0 320 120">
+  <rect width="100%" height="100%" fill="#0f172a" rx="8"/>
+  <g transform="translate(20,12)">
+    <circle cx="48" cy="48" r="36" fill="#06b6d4" />
+    <circle cx="36" cy="42" r="6" fill="#001219" />
+    <circle cx="60" cy="42" r="6" fill="#001219" />
+    <rect x="34" y="60" width="28" height="8" rx="4" fill="#001219" />
+    <text x="100" y="36" font-family="Segoe UI, Arial" font-size="16" fill="#e6f4ff">Agent</text>
+    <text x="100" y="64" font-family="Segoe UI, Arial" font-size="12" fill="#cfeefb">observes → acts</text>
+  </g>
+</svg>
